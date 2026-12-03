@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="splitlyGrad" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB929E" />
+      <stop offset="52%" stop-color="#5BB5F0" />
+      <stop offset="100%" stop-color="#3B9AE1" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#splitlyGrad)" />
+  <path
+    d="M21 18C21 16.3431 22.3431 15 24 15H40C41.6569 15 43 16.3431 43 18V47.2C43 48.0329 42.0609 48.5184 41.3812 48.0369L37.5 45.288L33.1538 48.3666C32.4631 48.8559 31.5369 48.8559 30.8462 48.3666L26.5 45.288L22.6188 48.0369C21.9391 48.5184 21 48.0329 21 47.2V18Z"
+    fill="white"
+  />
+  <path d="M26 24.5H38" stroke="#3B9AE1" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M26 31H35" stroke="#5BB5F0" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="37.5" cy="36.5" r="2.2" fill="#FB929E" />
+</svg>
